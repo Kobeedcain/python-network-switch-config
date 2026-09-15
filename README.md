@@ -180,6 +180,6 @@ For testing, use a controlled lab environment such as Cisco Packet Tracer or a n
 
 ## Author
 
-**Kobe Edcain**
+**Kobee cain**
 
 GitHub: https://github.com/Kobeedcain
